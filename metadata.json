@@ -1,0 +1,6 @@
+{
+  "name": "Apex Launcher",
+  "description": "Developer and Linux-inspired native Android home screen launcher with 8 workspace modes, terminal engine, developer toolbox, API client, and theme studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

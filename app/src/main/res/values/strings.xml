@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Apex Launcher</string>
+    <string name="live_wallpaper_description">Apex animated terminal and developer canvas live wallpaper</string>
+    <string name="notification_listener_label">Apex Launcher Notification Summary</string>
+</resources>

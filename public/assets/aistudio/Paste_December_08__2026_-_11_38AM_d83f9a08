@@ -1,0 +1,2108 @@
+# Apex Launcher – Developer & Hacker Edition
+
+## 1. Project objective
+
+Act as a Senior Android Application Architect, Kotlin Developer, Android Launcher Specialist, Linux Interface Designer, Cybersecurity Engineer and UI/UX Designer.
+
+Build a complete, production-ready native Android launcher named **Apex Launcher – Developer Edition**, which replaces the default Android home screen with a highly customizable software engineering, Linux terminal, hacker-inspired and futuristic productivity interface.
+
+The application should combine design concepts from:
+
+- Linux terminal
+- Kali Linux
+- Visual Studio Code
+- GitHub
+- Android Studio
+- Windows Terminal
+- Cyberpunk interfaces
+- Niagara Launcher
+- Nova Launcher
+- Total Launcher
+- Smart Launcher
+- Futuristic system monitoring dashboards
+
+The launcher must provide actual Android home screen functionality, application launching, application discovery, widgets, shortcuts, wallpaper management and gesture navigation.
+
+Do not create only a simulated hacker interface. Build a functional Android launcher suitable for everyday use.
+
+The hacker-inspired appearance must be aesthetic and productivity-focused, without fabricated hacking operations or unauthorized access to devices and networks.
+
+## 2. Technology stack
+
+Use:
+
+- Language: Kotlin
+- UI Framework: Jetpack Compose
+- Native Views: Android Views where required for widget hosting
+- Design System: Material Design 3 with a custom theme engine
+- Architecture: Clean Architecture + MVVM
+- Dependency Injection: Hilt
+- Local Database: Room SQLite
+- Preferences: Jetpack DataStore
+- Asynchronous Operations: Kotlin Coroutines and Flow
+- Navigation: Navigation Compose
+- Image Loading: Coil
+- Background Tasks: WorkManager
+- Application Discovery: LauncherApps and PackageManager
+- Application Shortcuts: ShortcutManager and LauncherApps
+- Widget Hosting: AppWidgetHost and AppWidgetManager
+- Wallpaper Management: WallpaperManager
+- Animation: Compose Animation and Canvas
+- Custom Graphics: Android Canvas, OpenGL ES or AGSL where supported
+- Security: Android Keystore and BiometricPrompt
+- File Selection: Storage Access Framework
+- Testing: JUnit, MockK and Compose UI Testing
+- Build System: Gradle Kotlin DSL
+- Minimum SDK: Android 10, API 29
+- Target SDK: Latest stable Google Play-compatible SDK
+
+Use mutually compatible stable dependencies.
+
+The application must work offline without requiring PHP, MySQL, Firebase or any paid backend for its core functionality.
+
+## 3. Default Android launcher integration
+
+Implement actual Android home screen replacement functionality.
+
+Register the launcher activity with:
+
+- ACTION_MAIN
+- CATEGORY_HOME
+- CATEGORY_DEFAULT
+
+Implement:
+
+- Default home application selection
+- RoleManager.ROLE_HOME where supported
+- Home button handling
+- Home screen restoration
+- Application launching
+- Application shortcuts
+- Installed application discovery
+- Package installation detection
+- Package removal detection
+- Application update detection
+- Work profile support where authorized
+- Launcher lifecycle management
+- Process recreation handling
+
+Allow users to return to their original launcher through Android settings.
+
+Do not attempt to replace Android system navigation, notification panels, lock screens or protected system interfaces through unauthorized APIs.
+
+## 4. First launch and onboarding
+
+Create a premium terminal-inspired onboarding experience.
+
+Display an optional animated startup sequence:
+
+```text
+[ OK ] Initializing Apex Launcher
+[ OK ] Loading interface engine
+[ OK ] Discovering applications
+[ OK ] Preparing workspace
+[ OK ] Loading user preferences
+
+System ready.
+Welcome, Developer.
+```
+
+These messages must represent actual initialization stages or be clearly identified as decorative animations.
+
+Onboarding steps:
+
+1. Welcome screen
+2. Select default launcher
+3. Choose interface style
+4. Select accent color
+5. Choose wallpaper
+6. Configure home screen
+7. Configure gestures
+8. Select system widgets
+9. Configure optional permissions
+10. Finish setup
+
+Allow users to skip optional configuration and customize later.
+
+## 5. Multiple launcher interface modes
+
+Implement completely different home screen layouts that users can switch between.
+
+### Mode 1 – Linux Terminal
+
+A command-driven home screen featuring:
+
+- Terminal command prompt
+- Monospace typography
+- Command history
+- Blinking cursor
+- Application launch commands
+- System information commands
+- Quick productivity commands
+- Configurable terminal colors
+- Optional virtual keyboard
+
+Example:
+
+```text
+developer@android:~$ status
+
+DEVICE       Android
+BATTERY      87%
+MEMORY       5.2 GB / 8 GB
+STORAGE      128 GB / 256 GB
+NETWORK      Wi-Fi Connected
+UPTIME       04h 32m
+
+developer@android:~$ _
+```
+
+All displayed system information must come from actual supported Android APIs.
+
+### Mode 2 – VS Code Workspace
+
+Create an IDE-inspired home screen.
+
+Include:
+
+- Left-side activity bar
+- Application explorer
+- Expandable application categories
+- Workspace tabs
+- Search panel
+- Terminal panel
+- Developer shortcuts
+- Status bar
+- Custom workspace profiles
+
+Example application explorer:
+
+```text
+EXPLORER
+├── Development
+│   ├── GitHub
+│   ├── Termux
+│   ├── Code Editor
+│   └── API Client
+├── Communication
+│   ├── Gmail
+│   ├── WhatsApp
+│   └── Outlook
+├── Productivity
+│   ├── Notes
+│   ├── Calendar
+│   └── Tasks
+└── System
+    ├── Settings
+    ├── Files
+    └── Calculator
+```
+
+### Mode 3 – Cyberpunk HUD
+
+Create a futuristic dashboard containing:
+
+- Circular battery indicators
+- Animated system information
+- Network status
+- Memory usage
+- Storage usage
+- Digital clock
+- Weather widget
+- Application shortcuts
+- Notification counters
+- Neon accent colors
+- Optional particle animations
+- Futuristic typography
+
+Avoid fake system monitoring values.
+
+### Mode 4 – Matrix Terminal
+
+Create a Matrix-inspired home screen featuring:
+
+- Animated digital rain
+- Green monospace text
+- Transparent application icons
+- Terminal application launcher
+- System status panels
+- Configurable animation density
+- Adjustable animation speed
+
+Pause animations whenever the launcher is not visible.
+
+### Mode 5 – Minimal Developer
+
+Create a distraction-free interface featuring:
+
+- Text-based application list
+- Large digital clock
+- Date and day
+- Favorite applications
+- Minimal notification counters
+- AMOLED black background
+- Monospace fonts
+- Fast application search
+
+### Mode 6 – Professional Workstation
+
+Create a productivity-focused dashboard featuring:
+
+- Work applications
+- Personal applications
+- Calendar
+- Tasks
+- Notes
+- Upcoming meetings
+- Frequently used applications
+- Project shortcuts
+- Quick actions
+- System information
+
+### Mode 7 – Classic Grid
+
+Provide a traditional Android launcher experience featuring:
+
+- Application icons
+- Multiple home screen pages
+- Folders
+- Dock
+- Widgets
+- Custom icon packs
+- Grid configuration
+
+### Mode 8 – Cybersecurity Operations Center
+
+Create a SOC-inspired visual interface containing:
+
+- Device status
+- Network connection status
+- Local network information
+- Permission overview
+- Battery status
+- Application security shortcuts
+- VPN status where accessible
+- System event summaries
+- Developer tools
+
+Clearly distinguish decorative visual effects from actual device security information.
+
+Do not claim to detect cyberattacks or malware without a legitimate detection mechanism.
+
+## 6. Terminal command engine
+
+Build a functional, extensible terminal command interpreter.
+
+Support command categories for application management, system information, navigation, productivity and launcher customization.
+
+### Application commands
+
+```text
+help
+apps
+apps --all
+apps --recent
+apps --favorites
+apps --system
+search whatsapp
+open whatsapp
+open gmail
+launch github
+info chrome
+favorite github
+unfavorite github
+hide instagram
+unhide instagram
+uninstall example
+```
+
+Uninstallation must open the Android-supported confirmation interface.
+
+### System commands
+
+```text
+status
+sysinfo
+battery
+memory
+storage
+network
+ip
+uptime
+device
+android
+display
+permissions
+```
+
+### Navigation commands
+
+```text
+home
+settings
+wifi
+bluetooth
+display-settings
+battery-settings
+storage-settings
+developer-options
+app-settings
+```
+
+Use supported Android settings intents.
+
+### Productivity commands
+
+```text
+note add "Complete API integration"
+notes
+task add "Deploy production build"
+tasks
+reminder add
+calendar
+calculator
+timer
+stopwatch
+search web
+```
+
+### Launcher customization commands
+
+```text
+theme list
+theme set matrix
+theme set cyberpunk
+theme set vscode
+theme set amoled
+wallpaper change
+accent blue
+accent green
+font monospace
+font-size 16
+clear
+history
+reset
+```
+
+Implement:
+
+- Command autocomplete
+- Tab completion
+- Command suggestions
+- Command history
+- Argument parsing
+- Quoted arguments
+- Command aliases
+- Custom commands
+- Command validation
+- Error messages
+- Colored output
+- Scrollable output
+- Copy command output
+- Command documentation
+- Interactive command help
+
+Use an allowlisted command registry.
+
+Do not execute arbitrary shell commands, downloaded scripts or privileged system operations.
+
+Optionally integrate with Termux through its documented, user-authorized interfaces as a separate feature.
+
+## 7. Developer command palette
+
+Implement a VS Code-inspired global command palette.
+
+Open using:
+
+- Swipe down gesture
+- Search button
+- Terminal shortcut
+- External keyboard shortcut
+- Configurable double-tap gesture
+
+Allow users to search:
+
+- Applications
+- Contacts
+- Launcher settings
+- Commands
+- Notes
+- Tasks
+- Bookmarks
+- Website shortcuts
+- Application shortcuts
+- Recent searches
+- Supported documents
+
+Support:
+
+- Fuzzy matching
+- Prefix matching
+- Keyword matching
+- Recent results
+- Frequently used results
+- Search result categories
+- Keyboard navigation
+- Instant application launching
+
+Example:
+
+```text
+> Open GitHub
+> Change theme
+> Create new task
+> Open Wi-Fi settings
+> Show battery status
+> Open project dashboard
+```
+
+## 8. Customizable home screen
+
+Build a complete home screen layout editor.
+
+Support:
+
+- Multiple home screen pages
+- Drag-and-drop application icons
+- Resizable widgets
+- Application folders
+- Custom application groups
+- Dock configuration
+- Grid configuration
+- Free-positioned layout elements
+- Text labels
+- Custom panels
+- Dividers
+- System information widgets
+- Terminal widgets
+- Clock widgets
+- Custom shortcuts
+
+Allow customization of:
+
+- Number of rows
+- Number of columns
+- Icon size
+- Icon shape
+- Icon spacing
+- Label visibility
+- Label font
+- Label color
+- Widget opacity
+- Panel transparency
+- Corner radius
+- Home screen margins
+- Status bar visibility where supported
+- Page transition animations
+
+Provide:
+
+- Layout editing mode
+- Undo and redo
+- Snap-to-grid
+- Alignment guides
+- Duplicate elements
+- Lock layout
+- Reset layout
+- Save layout preset
+- Import layout
+- Export layout
+
+## 9. Full-screen wallpaper studio
+
+Create a dedicated wallpaper and background management module.
+
+Support:
+
+- Full-screen images
+- Local gallery photographs
+- AMOLED wallpapers
+- Linux-inspired wallpapers
+- Cyberpunk city backgrounds
+- Abstract circuit boards
+- Source code-inspired backgrounds
+- Matrix backgrounds
+- Space wallpapers
+- Geometric backgrounds
+- Gradient wallpapers
+- Local video backgrounds
+- Animated particle backgrounds
+- Interactive touch effects
+
+Provide image customization:
+
+- Crop
+- Zoom
+- Pan
+- Rotate
+- Flip
+- Brightness
+- Contrast
+- Saturation
+- Blur
+- Vignette
+- Color tint
+- Dark overlay
+- Gradient overlay
+- Parallax intensity
+
+Support:
+
+- Different wallpapers per workspace
+- Different wallpapers per theme
+- Wallpaper collections
+- Random wallpaper rotation
+- Time-based wallpaper switching
+- Light and dark wallpaper variants
+- Wallpaper preview
+
+Use WallpaperManager for system wallpaper operations.
+
+For actual system-wide live wallpapers, implement an optional WallpaperService.
+
+Launcher-specific video backgrounds must stop when the launcher is not visible.
+
+Never allow wallpaper rendering to delay application launching.
+
+## 10. Animated wallpaper engine
+
+Create lightweight, configurable animation modules.
+
+Include:
+
+- Matrix digital rain
+- Falling source code
+- Floating particles
+- Animated circuit paths
+- Binary rain
+- Digital grid
+- Starfield
+- Neon wave
+- Radar-inspired animation
+- Floating geometric shapes
+- Animated terminal cursor
+- Glowing network nodes
+- Retro CRT scanlines
+- Subtle screen distortion
+
+Allow users to configure:
+
+- Animation speed
+- Particle density
+- Frame rate
+- Accent color
+- Glow intensity
+- Animation opacity
+- Touch interaction
+- Battery saver behavior
+
+Provide static fallbacks for low-power devices.
+
+Automatically pause or reduce animations during:
+
+- Battery saver mode
+- Low battery
+- Thermal restrictions
+- Screen-off state
+- Launcher background state
+
+## 11. Theme engine
+
+Build a centralized theme engine controlling the complete launcher appearance.
+
+Include at least 20 built-in themes:
+
+1. Matrix Green
+2. Kali Linux Blue
+3. Ubuntu Orange
+4. Arch Linux Blue
+5. VS Code Dark
+6. GitHub Dark
+7. Dracula
+8. Nord
+9. Tokyo Night
+10. Catppuccin-inspired
+11. Gruvbox-inspired
+12. Cyberpunk Yellow
+13. Neon Purple
+14. Retro Amber Terminal
+15. Retro CRT
+16. Midnight AMOLED
+17. Red Alert
+18. Solarized Dark
+19. Monochrome Developer
+20. Futuristic Glass
+
+Use original or appropriately licensed assets.
+
+Each theme must define:
+
+- Primary color
+- Secondary color
+- Accent color
+- Background color
+- Surface color
+- Text color
+- Muted text color
+- Success color
+- Warning color
+- Error color
+- Terminal prompt color
+- Command output color
+- Icon styling
+- Font configuration
+- Widget appearance
+- Wallpaper configuration
+- Animation configuration
+
+Allow users to create unlimited custom themes.
+
+## 12. Theme designer studio
+
+Create a professional theme editor.
+
+Allow users to customize:
+
+- All theme colors
+- Font family
+- Font size
+- Font weight
+- Terminal cursor
+- Terminal prompt
+- Background image
+- Background animation
+- Icon pack
+- Widget appearance
+- Dock appearance
+- Application drawer appearance
+- Folder appearance
+- Search bar appearance
+- Command palette appearance
+- System information panels
+
+Support:
+
+- Live preview
+- Color picker
+- HEX color input
+- RGB color input
+- Gradient editor
+- Transparency controls
+- Duplicate theme
+- Rename theme
+- Export theme as JSON
+- Import theme from JSON
+- Reset theme
+- Share theme configuration
+
+Validate imported theme files.
+
+Do not allow theme files to execute code.
+
+## 13. Application drawer
+
+Create multiple application drawer styles.
+
+### Supported layouts
+
+- Traditional grid
+- Alphabetical list
+- Terminal list
+- IDE explorer
+- Categorized cards
+- Horizontal pages
+- Compact text list
+- Recent application view
+- Frequently used application view
+
+Provide:
+
+- Application search
+- Alphabetical index
+- Application sorting
+- Application grouping
+- Application favorites
+- Application hiding
+- Custom application names
+- Custom application icons
+- Application information
+- Uninstall shortcut
+- Share application link
+- Add application to home screen
+
+Support sorting by:
+
+- Name
+- Installation date where available
+- Last update
+- Usage frequency with authorization
+- Last used with authorization
+- User-defined order
+
+Hidden applications should be hidden only from Apex Launcher, not disabled or removed from Android.
+
+## 14. Automatic application categorization
+
+Automatically categorize installed applications using available metadata and local rules.
+
+Default categories:
+
+- Development
+- Programming
+- Cybersecurity
+- Networking
+- Databases
+- Cloud Services
+- Communication
+- Social Media
+- Productivity
+- Finance
+- Banking
+- Shopping
+- Photography
+- Entertainment
+- Games
+- Utilities
+- System Tools
+- Business
+- Education
+- Travel
+- Uncategorized
+
+Allow users to:
+
+- Create categories
+- Rename categories
+- Delete categories
+- Change category icons
+- Assign applications manually
+- Move applications between categories
+- Apply category-specific colors
+- Collapse categories
+- Pin categories
+
+Manual categorization must take precedence over automatic classification.
+
+## 15. Icon customization
+
+Support:
+
+- Default application icons
+- Adaptive icons
+- Monochrome icons
+- Terminal text icons
+- Outline icons
+- Neon icons
+- Pixel icons
+- Material icons
+- Circular icons
+- Square icons
+- Rounded square icons
+- Transparent icons
+- Custom gallery images
+
+Implement compatibility with common third-party icon pack formats where technically feasible.
+
+Allow:
+
+- Per-application icon replacement
+- Per-application label replacement
+- Global icon tint
+- Icon size configuration
+- Icon background configuration
+- Icon glow
+- Icon shadows
+- Icon label visibility
+- Restore original icons
+
+Icon customization must not modify the actual installed application.
+
+## 16. Workspace profiles
+
+Implement multiple independent launcher workspaces.
+
+Default workspaces:
+
+- Personal
+- Software Development
+- Office
+- Freelancing
+- Cybersecurity
+- Entertainment
+- Focus Mode
+- Minimal Mode
+
+Each workspace should maintain its own:
+
+- Home screen layout
+- Application shortcuts
+- Application categories
+- Wallpaper
+- Theme
+- Widgets
+- Dock
+- Favorite applications
+- Gesture configuration
+- Hidden application preferences
+- Productivity shortcuts
+
+Allow quick switching using:
+
+- Terminal commands
+- Horizontal gestures
+- Workspace selector
+- Command palette
+- Home screen shortcut
+
+Optional automatic workspace switching:
+
+- Time of day
+- Day of week
+- User-selected schedule
+- Wi-Fi connection where supported and authorized
+- Manual activation
+
+Workspace profiles are launcher configurations, not separate Android user accounts or isolated security environments.
+
+## 17. Developer dashboard
+
+Create a dedicated developer productivity dashboard.
+
+Include:
+
+- Project shortcuts
+- GitHub repository bookmarks
+- GitLab bookmarks
+- Server shortcuts
+- Hosting control panel links
+- API documentation links
+- Database administration shortcuts
+- SSH client shortcuts
+- Termux shortcuts
+- Code editor shortcuts
+- Development notes
+- Task manager
+- Project deadlines
+- Frequently used tools
+
+Allow users to add custom project cards containing:
+
+- Project name
+- Description
+- Technology stack
+- Repository URL
+- Production URL
+- Development URL
+- Documentation URL
+- Hosting dashboard URL
+- Project status
+- Deadline
+- Notes
+- Associated applications
+
+Do not store SSH passwords, private keys or production credentials in ordinary project notes.
+
+## 18. Developer toolbox
+
+Build useful offline utilities directly into the launcher.
+
+Include:
+
+### Encoding and conversion
+
+- Base64 encode and decode
+- URL encode and decode
+- JSON formatter
+- JSON validator
+- XML formatter
+- UUID generator
+- Timestamp converter
+- Unix timestamp converter
+- HEX to RGB converter
+- Binary converter
+- Decimal converter
+- Unit converter
+
+### Text utilities
+
+- Regex tester
+- Text comparison
+- Word counter
+- Character counter
+- Case converter
+- Text sorting
+- Duplicate line removal
+- Markdown preview
+
+### Security utilities
+
+- Secure password generator
+- SHA-256 hash generator
+- SHA-512 hash generator
+- HMAC generator
+- File checksum verification
+- JWT decoder with clear verification status
+
+Use cryptographically secure randomness for password generation.
+
+Never present decoded JWT content as verified authentication.
+
+### Developer references
+
+- HTTP status codes
+- Common MIME types
+- Git command reference
+- Linux command reference
+- SQL reference
+- JavaScript reference
+- Kotlin reference
+- PHP reference
+- Python reference
+- Regular expression reference
+
+Keep utilities modular and available through terminal commands.
+
+## 19. API testing module
+
+Create an optional lightweight API client.
+
+Support:
+
+- GET
+- POST
+- PUT
+- PATCH
+- DELETE
+- HEAD
+- OPTIONS
+
+Provide:
+
+- Request URL
+- Query parameters
+- Custom headers
+- JSON body
+- Form data
+- Bearer token authentication
+- Basic authentication
+- Response status
+- Response headers
+- Response time
+- Response body
+- JSON formatting
+- Request history
+- Saved collections
+- Environment variables
+
+Store sensitive environment variables using Keystore-backed encryption.
+
+Never disable TLS certificate validation by default.
+
+Provide clear confirmation before sending requests that may modify or delete remote data.
+
+## 20. System monitoring dashboard
+
+Create a real-time device information dashboard using officially supported Android APIs.
+
+Display available information:
+
+### Device information
+
+- Manufacturer
+- Device model
+- Android version
+- SDK version
+- Security patch level
+- Device uptime
+- Screen resolution
+- Screen density
+- Refresh rate
+- Supported CPU architectures
+
+### Battery information
+
+- Battery percentage
+- Charging status
+- Battery temperature
+- Battery voltage
+- Battery health indicator where available
+- Power source
+- Battery saver status
+
+### Memory information
+
+- Total memory
+- Available memory
+- Estimated used memory
+- Low-memory status
+- Launcher memory usage
+
+### Storage information
+
+- Total internal storage
+- Available storage
+- Used storage
+- Launcher storage consumption
+
+### Processor information
+
+- CPU architecture
+- Available processor count
+- Thermal status where supported
+
+### Network information
+
+- Active network type
+- Wi-Fi connection status
+- Local IP address
+- Internet connectivity
+- VPN transport status
+- Signal information where authorized
+- Network traffic statistics where available
+
+Do not fabricate CPU utilization, GPU temperature, per-core statistics, process lists or system-wide traffic values when Android restricts access.
+
+Display unavailable metrics as unsupported.
+
+## 21. Network utility dashboard
+
+Implement legitimate diagnostic tools for user-authorized networks and endpoints.
+
+Include:
+
+- Local IP information
+- Public IP lookup with user consent
+- DNS lookup
+- Hostname resolution
+- HTTP connectivity testing
+- HTTPS certificate information
+- Internet latency measurement
+- Gateway information where available
+- User-specified host connectivity testing
+- Network interface information
+- Network connection history while the launcher is active
+
+Allow users to save frequently used development server endpoints.
+
+Do not automatically scan networks or attempt unauthorized access.
+
+Clearly explain that internet connectivity tests may send requests to external services.
+
+## 22. System widgets
+
+Create built-in widgets for:
+
+- Digital clock
+- Analog clock
+- Binary clock
+- Terminal clock
+- Calendar
+- Date
+- Battery percentage
+- Battery temperature
+- Memory usage
+- Storage usage
+- Network status
+- Device uptime
+- Weather
+- Daily tasks
+- Quick notes
+- Upcoming events
+- Developer shortcuts
+- Favorite applications
+- Application usage
+- Notification count
+- Focus timer
+- Countdown timer
+- Project deadlines
+- Custom terminal output
+
+Support multiple widget styles:
+
+- Terminal text
+- Circular progress
+- Horizontal progress
+- Vertical progress
+- Glassmorphism
+- Minimal cards
+- ASCII art
+- Futuristic HUD
+
+Allow widget resizing, repositioning and theme customization.
+
+Use adaptive refresh intervals to minimize battery consumption.
+
+## 23. Third-party Android widget support
+
+Implement actual Android widget hosting using AppWidgetHost and AppWidgetManager.
+
+Allow users to:
+
+- Browse available widgets
+- Add widgets
+- Complete widget binding authorization
+- Configure widgets
+- Resize widgets
+- Move widgets
+- Remove widgets
+- Restore widgets where possible
+
+Support Android RemoteViews through appropriate native View integration.
+
+Handle widget lifecycle and configuration activities correctly.
+
+Do not substitute screenshots for functional third-party widgets.
+
+## 24. Gesture navigation
+
+Implement customizable launcher gestures.
+
+Supported gestures:
+
+- Swipe up
+- Swipe down
+- Swipe left
+- Swipe right
+- Double tap
+- Long press
+- Pinch in
+- Pinch out
+- Two-finger swipe up
+- Two-finger swipe down
+- Dock swipe
+- Application icon swipe
+
+Allow gestures to trigger:
+
+- Open application drawer
+- Open terminal
+- Open command palette
+- Open selected application
+- Open system settings
+- Open quick tools
+- Switch workspace
+- Show developer dashboard
+- Show notifications where officially supported
+- Lock screen where authorized
+- Toggle launcher theme
+- Change wallpaper
+- Open recent launcher search
+- Open focus mode
+
+Do not interfere with Android system navigation gestures.
+
+Do not abuse accessibility services to implement restricted global actions.
+
+## 25. Notification center
+
+Create an optional launcher notification dashboard using NotificationListenerService with explicit user authorization.
+
+Display:
+
+- Application notification counts
+- Unread notification summaries
+- Recent notifications
+- Priority notifications
+- Notification groups
+- Communication notifications
+- Business notifications
+- System notifications
+
+Allow:
+
+- Open original notification
+- Dismiss notification where supported
+- Filter notifications
+- Hide sensitive previews
+- Mute launcher-level notification indicators
+- Configure notification badges
+
+Provide terminal commands:
+
+```text
+notifications
+notifications --recent
+notifications --count
+```
+
+Do not store notification content unnecessarily.
+
+Hide OTPs, banking information and private message content by default in launcher summaries.
+
+The notification dashboard must not claim to replace the Android system notification shade.
+
+## 26. Application usage dashboard
+
+Use UsageStatsManager only after the user grants usage access.
+
+Display:
+
+- Frequently used applications
+- Recently used applications
+- Daily application usage
+- Weekly application usage
+- Application launch frequency where available
+- Productivity application usage
+- Entertainment application usage
+- Screen usage estimates
+
+Provide:
+
+- Daily charts
+- Weekly charts
+- Application category charts
+- Usage trends
+- Focus mode statistics
+
+Clearly identify estimated or unavailable usage data.
+
+## 27. Focus mode
+
+Create a distraction-free workspace.
+
+Features:
+
+- Select allowed applications
+- Hide distracting applications from launcher views
+- Minimal home screen
+- Pomodoro timer
+- Focus session timer
+- Daily focus goals
+- Task checklist
+- Focus history
+- Break reminders
+- Optional Do Not Disturb integration with authorization
+
+Focus mode should control launcher visibility and productivity behavior.
+
+Do not claim to block applications system-wide unless a legitimate, authorized Android capability is available.
+
+## 28. Personal productivity modules
+
+Create lightweight offline productivity tools.
+
+### Notes
+
+- Quick notes
+- Markdown notes
+- Code snippets
+- Pinned notes
+- Search notes
+- Tags
+- Export notes
+
+### Tasks
+
+- Create tasks
+- Edit tasks
+- Delete tasks
+- Priorities
+- Due dates
+- Reminders
+- Project association
+- Recurring tasks
+- Completion history
+
+### Calendar
+
+- Daily agenda
+- Weekly agenda
+- Monthly calendar
+- Upcoming events
+- Optional Android Calendar integration
+
+### Timers
+
+- Pomodoro timer
+- Countdown timer
+- Stopwatch
+- Multiple named timers
+
+### Bookmarks
+
+- Website bookmarks
+- Repository bookmarks
+- Server bookmarks
+- Documentation bookmarks
+- Bookmark categories
+
+Make all productivity tools accessible through the terminal and command palette.
+
+## 29. Custom shortcuts and macros
+
+Allow users to create custom launcher commands and action sequences.
+
+Examples:
+
+```text
+work
+coding
+office
+meeting
+focus
+night
+server
+projects
+```
+
+A custom command may:
+
+- Switch workspace
+- Apply theme
+- Open an application
+- Open a URL
+- Open a saved project
+- Create a note
+- Start a timer
+- Display system information
+- Open a settings screen
+
+Example workflow:
+
+```text
+Command: coding
+
+Actions:
+1. Switch to Development workspace
+2. Apply VS Code Dark theme
+3. Start focus timer
+4. Open code editor
+```
+
+Implement:
+
+- Visual action builder
+- Command alias
+- Action ordering
+- Confirmation for sensitive actions
+- Enable/disable macros
+- Macro execution history
+- Error handling
+
+Use predefined safe actions instead of arbitrary shell execution.
+
+Respect Android restrictions on launching multiple applications from the background.
+
+## 30. Privacy and application hiding
+
+Provide:
+
+- Hide selected applications from launcher views
+- Private application category
+- Biometric protection for private launcher folders
+- PIN protection
+- Hide notification previews
+- Hide sensitive project information
+- Secure notes
+- Optional screenshot protection for private screens
+
+Clearly explain that launcher-level application hiding and authentication do not provide system-wide application locking.
+
+Applications may remain accessible through Android settings, notifications or other launch mechanisms.
+
+Do not falsely advertise this feature as a secure Android container.
+
+## 31. Dock customization
+
+Support:
+
+- Bottom dock
+- Left-side dock
+- Right-side dock
+- Floating dock
+- Terminal shortcut dock
+- Text-based dock
+- Hidden dock
+- Multiple dock pages
+
+Allow customization of:
+
+- Icon count
+- Icon size
+- Dock height
+- Dock background
+- Transparency
+- Blur
+- Corner radius
+- Labels
+- Dock gestures
+- Dock animation
+
+Allow separate dock configurations per workspace.
+
+## 32. Custom lock screen appearance limitations
+
+Provide a launcher screen-lock shortcut and optional decorative standby screen.
+
+Support:
+
+- Digital clock
+- Device information
+- AMOLED standby display
+- Animated terminal-style display
+
+Do not replace, bypass or weaken Android's secure lock screen.
+
+Any decorative standby screen must be clearly distinguished from the actual Android lock screen.
+
+Do not claim to implement a system-wide always-on display replacement.
+
+## 33. Boot and startup animations
+
+Create optional launcher startup animations.
+
+Include:
+
+- Linux boot sequence
+- Terminal initialization
+- Matrix startup
+- Cyberpunk system activation
+- Developer workstation initialization
+- Minimal logo animation
+
+Allow users to customize:
+
+- Startup message
+- Username
+- Hostname
+- Animation duration
+- Text color
+- Cursor style
+- Sound
+- Enable/disable animation
+
+Never delay access to the home screen unnecessarily.
+
+These animations apply to launcher startup, not the Android operating system boot animation.
+
+## 34. User identity and terminal personalization
+
+Allow users to configure:
+
+- Developer display name
+- Terminal username
+- Terminal hostname
+- Profile photograph
+- Developer title
+- Custom greeting
+- Custom status message
+- Personal motto
+- ASCII art logo
+- Terminal prompt format
+
+Example:
+
+```text
+ashok@apex:~$ _
+```
+
+Alternative prompt formats:
+
+```text
+root@android:~#
+developer@workspace:~$
+apex:/home/projects >
+[DEV] ~/workspace $
+```
+
+The root-style prompt is decorative and must not imply that the device has root access.
+
+## 35. Backup and restore
+
+Implement secure local backup and restore.
+
+Include:
+
+- Home screen layouts
+- Workspace profiles
+- Theme configurations
+- Wallpapers
+- Application categories
+- Icon customizations
+- Gesture mappings
+- Terminal aliases
+- Custom commands
+- Macros
+- Notes
+- Tasks
+- Project bookmarks
+- Widget configuration metadata
+
+Support:
+
+- Export as JSON
+- Complete ZIP backup
+- Password-protected backup
+- Encrypted backup
+- Selective restore
+- Restore preview
+- Backup integrity verification
+- Backup version migration
+
+Do not export credentials, access tokens or encryption keys in plaintext.
+
+Handle missing applications and unavailable widgets gracefully during restore.
+
+## 36. Application screens
+
+Implement the following screens:
+
+1. Splash screen
+2. Onboarding
+3. Default launcher setup
+4. Home screen
+5. Terminal home
+6. VS Code workspace
+7. Cyberpunk dashboard
+8. Matrix home
+9. Minimal home
+10. Classic grid home
+11. Application drawer
+12. Application search
+13. Command palette
+14. Terminal history
+15. Terminal command reference
+16. Application categories
+17. Application details
+18. Hidden applications
+19. Favorites
+20. Workspace manager
+21. Workspace editor
+22. Home screen editor
+23. Widget picker
+24. Widget editor
+25. Theme gallery
+26. Theme designer
+27. Wallpaper gallery
+28. Wallpaper editor
+29. Animation settings
+30. Icon pack manager
+31. Gesture settings
+32. Dock settings
+33. Developer dashboard
+34. Project manager
+35. Developer toolbox
+36. API client
+37. Network utilities
+38. System monitor
+39. Notification dashboard
+40. Application usage dashboard
+41. Focus mode
+42. Notes
+43. Tasks
+44. Calendar
+45. Timers
+46. Bookmarks
+47. Custom commands
+48. Macro editor
+49. Security settings
+50. Backup and restore
+51. Permission manager
+52. Performance settings
+53. Diagnostics
+54. General settings
+55. About launcher
+
+## 37. Design system
+
+Use a premium dark interface with developer-oriented typography.
+
+### Default developer palette
+
+- Background: #080C14
+- Surface: #0F172A
+- Elevated Surface: #1E293B
+- Primary: #00D9FF
+- Secondary: #7C3AED
+- Success: #00FF88
+- Warning: #F59E0B
+- Error: #FF4757
+- Primary Text: #E2E8F0
+- Secondary Text: #64748B
+- Border: #243244
+
+### Matrix palette
+
+- Background: #000000
+- Primary: #00FF41
+- Secondary: #008F11
+- Text: #00FF41
+- Muted Text: #006B0C
+- Surface: #061008
+
+### VS Code-inspired palette
+
+- Background: #1E1E1E
+- Sidebar: #252526
+- Surface: #2D2D30
+- Primary: #007ACC
+- Text: #D4D4D4
+- Secondary Text: #858585
+- Success: #4EC9B0
+- Warning: #DCDCAA
+- Error: #F44747
+
+### Typography
+
+Use appropriately licensed fonts such as:
+
+- JetBrains Mono
+- Fira Code
+- Source Code Pro
+- IBM Plex Mono
+- Space Mono
+- Roboto Mono
+- Inter
+
+Provide font scaling, accessible contrast, TalkBack support and reduced-motion settings.
+
+Avoid making the interface visually impressive at the expense of readability.
+
+## 38. Local database schema
+
+Design a normalized Room SQLite database.
+
+Include entities:
+
+- launcher_settings
+- installed_app_metadata
+- app_categories
+- app_category_mappings
+- app_favorites
+- hidden_apps
+- app_icon_overrides
+- app_label_overrides
+- workspaces
+- workspace_settings
+- home_pages
+- home_items
+- home_folders
+- folder_items
+- dock_items
+- widget_instances
+- widget_configurations
+- themes
+- theme_colors
+- theme_fonts
+- wallpaper_assets
+- wallpaper_collections
+- animation_configurations
+- gesture_mappings
+- terminal_commands
+- terminal_aliases
+- terminal_history
+- custom_commands
+- macros
+- macro_actions
+- developer_projects
+- project_bookmarks
+- api_collections
+- api_requests
+- api_environments
+- notes
+- code_snippets
+- tasks
+- reminders
+- focus_sessions
+- bookmarks
+- search_history
+- backup_history
+- diagnostic_logs
+
+Use proper foreign keys, indexes, unique constraints and database migrations.
+
+Use Android package information as the authoritative source for installed applications.
+
+Avoid unnecessary duplication of system data.
+
+## 39. Project folder structure
+
+Use a scalable modular architecture.
+
+```text
+ApexLauncher/
+├── app/
+├── core/
+│   ├── common/
+│   ├── launcher/
+│   ├── database/
+│   ├── datastore/
+│   ├── security/
+│   ├── permissions/
+│   ├── systeminfo/
+│   ├── applications/
+│   ├── widgets/
+│   ├── wallpaper/
+│   ├── animations/
+│   ├── terminal/
+│   ├── designsystem/
+│   └── testing/
+├── engine/
+│   ├── theme/
+│   ├── layout/
+│   ├── command/
+│   ├── gesture/
+│   ├── search/
+│   ├── macro/
+│   └── workspace/
+├── feature/
+│   ├── onboarding/
+│   ├── home/
+│   ├── terminal/
+│   ├── vscode/
+│   ├── cyberpunk/
+│   ├── matrix/
+│   ├── minimal/
+│   ├── appdrawer/
+│   ├── search/
+│   ├── categories/
+│   ├── workspaces/
+│   ├── themes/
+│   ├── wallpaperstudio/
+│   ├── icons/
+│   ├── widgets/
+│   ├── gestures/
+│   ├── developer/
+│   ├── toolbox/
+│   ├── apiclient/
+│   ├── network/
+│   ├── systemmonitor/
+│   ├── notifications/
+│   ├── usage/
+│   ├── focus/
+│   ├── notes/
+│   ├── tasks/
+│   ├── calendar/
+│   ├── macros/
+│   ├── backup/
+│   └── settings/
+├── services/
+│   ├── notifications/
+│   ├── livewallpaper/
+│   └── reminders/
+├── build-logic/
+├── gradle/
+└── docs/
+```
+
+## 40. Performance requirements
+
+The launcher is a critical Android interface and must remain extremely responsive.
+
+Prioritize:
+
+- Fast cold startup
+- Immediate home screen rendering
+- Smooth scrolling
+- Fast application launching
+- Efficient application discovery
+- Cached application icons
+- Lazy loading
+- Efficient database queries
+- Minimal background processing
+- Low memory consumption
+- Battery-efficient animations
+- Adaptive widget refresh rates
+- Fast application search
+
+Do not perform network requests during critical home screen startup.
+
+Provide performance modes:
+
+- Maximum performance
+- Balanced
+- Battery saver
+- Minimal
+- Ultra AMOLED
+
+Automatically disable expensive visual effects when necessary.
+
+Measure startup latency, frame rendering performance, memory usage and battery consumption on physical devices.
+
+## 41. Security and permission architecture
+
+Request permissions only when necessary.
+
+Optional permissions and special access may include:
+
+- Notification access
+- Usage access
+- Calendar access
+- Contacts access
+- Location access for weather
+- Widget binding authorization
+- Wallpaper access
+- Notification permission
+- Do Not Disturb access
+
+Implement:
+
+- Permission dashboard
+- Permission explanation
+- Graceful permission denial
+- Permission revocation handling
+- Secure credential storage
+- Sensitive information redaction
+- Encrypted backups
+- Biometric authentication
+- Private notes protection
+
+Use minimal package visibility declarations where possible.
+
+Review Google Play package visibility policies before requesting QUERY_ALL_PACKAGES.
+
+Do not require root access, ADB, Shizuku, device administrator privileges or accessibility services for core launcher functionality.
+
+Optional privileged integrations must be separate, explicitly authorized and fully documented.
+
+## 42. Error handling and diagnostics
+
+Handle:
+
+- Default launcher role revoked
+- Application removed
+- Application disabled
+- Missing shortcut
+- Missing widget
+- Invalid theme file
+- Wallpaper loading failure
+- Animation rendering failure
+- Missing permissions
+- Database migration failure
+- Insufficient storage
+- Unsupported Android APIs
+- Launcher process recreation
+- Work profile unavailable
+
+Provide a diagnostics screen showing:
+
+- Default launcher status
+- Android version
+- Device model
+- Application version
+- Installed application count
+- Widget count
+- Theme status
+- Workspace status
+- Memory usage
+- Permission status
+- Sanitized diagnostic logs
+
+Always provide a safe default home screen if custom layouts or themes fail.
+
+## 43. Testing requirements
+
+Create comprehensive tests for:
+
+- Default launcher selection
+- Home button behavior
+- Application discovery
+- Application launching
+- Application installation and removal
+- Terminal command parsing
+- Command autocomplete
+- Command aliases
+- Workspace switching
+- Theme switching
+- Wallpaper rendering
+- Application hiding
+- Home screen editing
+- Drag-and-drop
+- Widget hosting
+- Widget resizing
+- Gesture recognition
+- Notification access
+- Usage statistics
+- Macro execution
+- Backup and restore
+- Process recreation
+- Database migrations
+- Accessibility
+- Performance
+
+Test on physical Android devices from multiple manufacturers.
+
+Include testing for:
+
+- Samsung One UI
+- Google Pixel
+- Xiaomi HyperOS
+- OnePlus OxygenOS
+- Oppo ColorOS
+- Vivo
+- Realme
+- Motorola
+
+Document manufacturer-specific limitations.
+
+## 44. Development phases
+
+### Phase 1 – Core launcher
+
+- Project setup
+- Default launcher integration
+- Application discovery
+- Application launching
+- Application drawer
+- Basic home screen
+- Search
+- Settings
+- Room database
+
+### Phase 2 – Developer interface
+
+- Terminal home screen
+- Command interpreter
+- Command history
+- Autocomplete
+- VS Code workspace
+- System information dashboard
+- Command palette
+
+### Phase 3 – Personalization
+
+- Theme engine
+- Theme designer
+- Wallpaper studio
+- Animated backgrounds
+- Icon customization
+- Dock customization
+- Gesture engine
+- Workspace profiles
+
+### Phase 4 – Advanced launcher features
+
+- Home screen layout editor
+- Multiple pages
+- Application folders
+- Widget hosting
+- Application categories
+- Notification dashboard
+- Usage dashboard
+
+### Phase 5 – Developer productivity
+
+- Developer dashboard
+- Project bookmarks
+- Developer toolbox
+- API client
+- Network diagnostics
+- Notes
+- Tasks
+- Timers
+- Focus mode
+- Custom commands
+- Macros
+
+### Phase 6 – Security and optimization
+
+- Secure storage
+- Private launcher folders
+- Permission management
+- Backup and restore
+- Performance optimization
+- Battery optimization
+- Accessibility
+
+### Phase 7 – Production release
+
+- Physical device testing
+- Manufacturer compatibility testing
+- Security review
+- Google Play policy review
+- Privacy policy
+- Data Safety documentation
+- Signed APK
+- Android App Bundle
+- Release documentation
+
+## 45. Mandatory development instructions
+
+1. Build a real Android launcher, not a simulated home screen.
+2. Generate complete, compilable Kotlin code.
+3. Use Jetpack Compose and native Android APIs.
+4. Do not leave core features as placeholder screens.
+5. Do not fabricate device information.
+6. Do not simulate successful system commands.
+7. Do not require root access for normal functionality.
+8. Do not bypass Android security restrictions.
+9. Keep the application offline-first.
+10. Avoid unnecessary paid services.
+11. Use maintained open-source libraries.
+12. Implement proper loading, empty and error states.
+13. Build and test after every development phase.
+14. Preserve existing functionality during subsequent phases.
+15. Optimize battery consumption and startup performance.
+16. Make all advanced visual effects optional.
+17. Provide safe fallback layouts.
+18. Document Android API and manufacturer limitations.
+19. Never store sensitive credentials in plaintext.
+20. Keep the launcher functional even when optional permissions are denied.
+21. Ensure all theme imports are validated and non-executable.
+22. Do not make unauthorized changes to system settings.
+23. Prioritize everyday usability over decorative animations.
+
+## 46. Expected deliverables
+
+Generate:
+
+- Complete Android Studio project
+- Kotlin source code
+- Jetpack Compose screens
+- Default launcher implementation
+- Application discovery engine
+- Terminal command engine
+- Command palette
+- Home screen layout engine
+- Theme engine
+- Theme designer
+- Wallpaper studio
+- Live wallpaper service
+- Animation engine
+- Workspace manager
+- Application drawer
+- Widget hosting engine
+- Gesture engine
+- Developer toolbox
+- API testing module
+- System monitoring module
+- Productivity modules
+- Room database
+- Secure backup system
+- Unit tests
+- Integration tests
+- Compose UI tests
+- Android manifest
+- Gradle configuration
+- R8/ProGuard configuration
+- README.md
+- Architecture documentation
+- Database documentation
+- Terminal command documentation
+- Theme format documentation
+- Permission documentation
+- Privacy policy draft
+- Build and deployment instructions
+
+Before writing implementation code, generate:
+
+1. Complete system architecture.
+2. Module dependency diagram.
+3. Database ER diagram.
+4. Launcher lifecycle diagram.
+5. Application discovery workflow.
+6. Terminal command execution workflow.
+7. Theme engine architecture.
+8. Widget hosting architecture.
+9. Home screen layout data model.
+10. Gesture recognition state machine.
+11. Screen navigation map.
+12. Android permission matrix.
+13. Android version compatibility matrix.
+14. Performance optimization strategy.
+15. Development roadmap.
+16. Acceptance criteria for every development phase.
+
+Then begin implementation systematically.
+
+The final product must be a complete, functional, premium Android launcher that transforms an ordinary Android phone into a highly customizable software developer workstation while maintaining excellent performance, privacy, reliability and everyday usability.
